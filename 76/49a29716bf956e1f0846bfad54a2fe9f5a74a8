@@ -1,0 +1,22 @@
+tools/local-jev/hiai-gen.py
+  s_73e46ed218e63b::t_71f4cdb39756a2 1106-1108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "7649a29716bf956e1f0846bfad54a2fe9f5a74a8",
+  "prompts": {},
+  "sessions": {
+    "s_73e46ed218e63b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b60db16b-389b-4ed5-a220-ec7c2ade6b7b",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
