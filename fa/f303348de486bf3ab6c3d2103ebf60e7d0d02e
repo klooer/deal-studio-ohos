@@ -1,0 +1,66 @@
+tools/local-jev/eval/runlog-calibrate.py
+  s_3dc4d43033fcf1::t_79ebd020bc6ef0 1-144
+  s_3dc4d43033fcf1::t_9396e9d1a9736c 145-147
+  s_3dc4d43033fcf1::t_9780e5beb39091 148-149
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_48b39f89433f25 145-208
+tools/local-jev/eval/README.md
+  s_3dc4d43033fcf1::t_abb937d6daeb11 39-49,57,67,81
+tools/local-jev/eval/state-condense.py
+  s_3dc4d43033fcf1::t_4d6f858fa80001 81-86,89-91,94-115,135-136,142-147,173-184,206-207,214-215,218-219,226-227,239-241,248,261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "faf303348de486bf3ab6c3d2103ebf60e7d0d02e",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "deepseek-v4.1-flash-1017, glm-5.3"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 144,
+      "total_deletions": 0,
+      "overridden_lines": 0,
+      "turn_models": {
+        "t_11925838176675": "deepseek-v4.1-flash-1017",
+        "t_22930e5a725b36": "deepseek-v4.1-flash-1017",
+        "t_250cb5a1952d8e": "deepseek-v4.1-flash-1017",
+        "t_271538fe9ff78f": "deepseek-v4.1-flash-1017",
+        "t_2ea214c98f7efd": "deepseek-v4.1-flash-1017",
+        "t_5685555c9b1a44": "deepseek-v4.1-flash-1017",
+        "t_6152c96e9cddfa": "deepseek-v4.1-flash-1017",
+        "t_7139219871e5b8": "deepseek-v4.1-flash-1017",
+        "t_79ebd020bc6ef0": "glm-5.3",
+        "t_7f3c49cbbf720f": "deepseek-v4.1-flash-1017",
+        "t_89d3334e3b3c32": "deepseek-v4.1-flash-1017",
+        "t_a33873441bb0ee": "deepseek-v4.1-flash-1017",
+        "t_ac311e44537797": "glm-5.3",
+        "t_b409ed8b434c48": "deepseek-v4.1-flash-1017",
+        "t_c532bf33dbe175": "deepseek-v4.1-flash-1017",
+        "t_d45dc50e383c51": "deepseek-v4.1-flash-1017",
+        "t_d8a06efb64da13": "deepseek-v4.1-flash-1017",
+        "t_dade1aaf07faec": "deepseek-v4.1-flash-1017",
+        "t_e38331589f0c5e": "deepseek-v4.1-flash-1017"
+      },
+      "model_totals": {
+        "deepseek-v4.1-flash-1017": {
+          "additions": 52,
+          "deletions": 123
+        },
+        "glm-5.3": {
+          "additions": 368,
+          "deletions": 0
+        }
+      }
+    }
+  }
+}
