@@ -1,0 +1,36 @@
+.gitignore
+  s_73e46ed218e63b::t_0de5d78167609c 51-54
+docs/local-jev/build.md
+  s_73e46ed218e63b::t_5c44e4e62a2ec6 72-91
+docs/local-jev/host-eval.md
+  s_73e46ed218e63b::t_cea84ee1190d77 209-232
+docs/local-selector-integration.md
+  s_73e46ed218e63b::t_74edae3cbfdb70 192-197
+entry/src/main/ets/vera/SelectorMetrics.ets
+  s_73e46ed218e63b::t_160ed56c2ed69d 55,256-260,291-294
+entry/src/main/ets/vera/VeraCompose.ets
+  s_73e46ed218e63b::t_ca8dbced5146a9 33,4875-4897
+tools/local-jev/eval/runlog-calibrate.py
+  s_73e46ed218e63b::t_06c5eadeacc977 36-37
+tools/vera-harness/selector-metrics-check.js
+  s_73e46ed218e63b::t_e68b815158b54a 65-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "c83e2097b2325565a8676c14aeead39f55075764",
+  "prompts": {},
+  "sessions": {
+    "s_73e46ed218e63b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b60db16b-389b-4ed5-a220-ec7c2ade6b7b",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
