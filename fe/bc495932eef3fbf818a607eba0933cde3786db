@@ -1,0 +1,14 @@
+docs/local-jev/README.md
+  h_a03eed9a33d93b 60,131,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "febc495932eef3fbf818a607eba0933cde3786db",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  }
+}
