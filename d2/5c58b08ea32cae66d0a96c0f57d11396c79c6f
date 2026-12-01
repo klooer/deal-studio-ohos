@@ -1,0 +1,24 @@
+docs/local-jev/host-eval.md
+  s_73e46ed218e63b::t_8856822db2e3bc 383-411
+native/local-jev/vendor/candle-core/src/quantized/neon.rs
+  s_73e46ed218e63b::t_40ff8ff7adfeef 14-31,47-49,51-55,57,59,62-66,68-71,73-89,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "d25c58b08ea32cae66d0a96c0f57d11396c79c6f",
+  "prompts": {},
+  "sessions": {
+    "s_73e46ed218e63b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b60db16b-389b-4ed5-a220-ec7c2ade6b7b",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
