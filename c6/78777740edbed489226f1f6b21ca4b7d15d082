@@ -1,0 +1,22 @@
+docs/local-jev/host-eval.md
+  s_73e46ed218e63b::t_a33a1b00d0f87b 453-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "c678777740edbed489226f1f6b21ca4b7d15d082",
+  "prompts": {},
+  "sessions": {
+    "s_73e46ed218e63b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b60db16b-389b-4ed5-a220-ec7c2ade6b7b",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
