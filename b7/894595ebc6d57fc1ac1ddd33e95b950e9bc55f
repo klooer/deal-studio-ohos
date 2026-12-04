@@ -1,0 +1,32 @@
+docs/local-jev/README.md
+  s_3dc4d43033fcf1::t_a6efcd27b0c83d 51-66,127-133,169,229-249,289-293,299-301
+docs/local-jev/cpu-vs-npu-vs-cloud.md
+  s_3dc4d43033fcf1::t_8417f2fb7e45ba 3-9
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_8c9e961fe86712 292-294,319-320,322-326
+docs/local-jev/on-device-model-summary.html
+  s_3dc4d43033fcf1::t_108f61f35bd660 69-70
+docs/local-jev/replacement-analysis.md
+  s_3dc4d43033fcf1::t_ec97c589b725c7 750-754
+tools/local-jev/eval/README.md
+  s_3dc4d43033fcf1::t_15c1b1729207b1 109-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "b7894595ebc6d57fc1ac1ddd33e95b950e9bc55f",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
