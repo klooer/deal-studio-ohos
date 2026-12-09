@@ -1,0 +1,24 @@
+docs/local-jev/README.md
+  s_3dc4d43033fcf1::t_97485013b644b2 345-346,350-356,363-364,381-386,432-435
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_2ccb01b863f4cd 725-740
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "2a6c65df88cc183888224416accb56839dfa3731",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
