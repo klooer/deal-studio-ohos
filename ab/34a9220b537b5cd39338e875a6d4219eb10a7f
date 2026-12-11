@@ -1,0 +1,54 @@
+tools/local-jev/eval/gguf-build.py
+  s_3dc4d43033fcf1::t_0afac5f1778ae4 1-25,33-172
+  s_3dc4d43033fcf1::t_0c52df04f6210b 26-32
+tools/local-jev/eval/distill-train.py
+  s_3dc4d43033fcf1::t_a3efeb8ed12573 122-124
+  h_a03eed9a33d93b 51-52
+  s_3dc4d43033fcf1::t_fbc3a8622002d5 53
+  s_3dc4d43033fcf1::t_fe313eaeedd640 1-50,54-71,78-117,125-276
+  s_3dc4d43033fcf1::t_585159637cf21e 72-77
+  s_3dc4d43033fcf1::t_da3d1e1f3cd613 118-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "ab34a9220b537b5cd39338e875a6d4219eb10a7f",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "glm-5.3"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 477,
+      "total_deletions": 13,
+      "overridden_lines": 1,
+      "model_overridden": {
+        "glm-5.3": 1
+      },
+      "turn_models": {
+        "t_0afac5f1778ae4": "glm-5.3",
+        "t_0c52df04f6210b": "glm-5.3",
+        "t_585159637cf21e": "glm-5.3",
+        "t_72a600b7f613b2": "glm-5.3",
+        "t_a3efeb8ed12573": "glm-5.3",
+        "t_da3d1e1f3cd613": "glm-5.3",
+        "t_fbc3a8622002d5": "glm-5.3",
+        "t_fe313eaeedd640": "glm-5.3"
+      },
+      "model_totals": {
+        "glm-5.3": {
+          "additions": 477,
+          "deletions": 13
+        }
+      }
+    }
+  }
+}
