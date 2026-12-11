@@ -1,0 +1,40 @@
+docs/local-jev/build.md
+  s_3dc4d43033fcf1::t_6794cbbc05cd6d 138-161
+docs/local-jev/cpu-vs-cloud.md
+  s_3dc4d43033fcf1::t_af47e8134a388f 3-4
+docs/local-jev/on-device-model-summary.html
+  s_3dc4d43033fcf1::t_0a5d6bb5bdd31f 203,231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "fc2b9a36063910ecd7daa2383cf7cc3468e5c71c",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "glm-5.3"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 24,
+      "total_deletions": 13,
+      "overridden_lines": 0,
+      "turn_models": {
+        "t_6794cbbc05cd6d": "glm-5.3"
+      },
+      "model_totals": {
+        "glm-5.3": {
+          "additions": 24,
+          "deletions": 13
+        }
+      }
+    }
+  }
+}
