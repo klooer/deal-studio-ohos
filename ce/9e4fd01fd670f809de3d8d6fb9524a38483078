@@ -1,0 +1,26 @@
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_546cc15b4eee6e 886-915
+tools/local-jev/eval/token-ab-analyze.py
+  s_3dc4d43033fcf1::t_87b9d67a100ece 1-99
+tools/local-jev/eval/token-ab-deck.py
+  s_3dc4d43033fcf1::t_8004b29154182b 1-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "ce9e4fd01fd670f809de3d8d6fb9524a38483078",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
