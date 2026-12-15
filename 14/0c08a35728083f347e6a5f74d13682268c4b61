@@ -1,0 +1,22 @@
+tools/local-jev/eval/token-ab-deck-extended.py
+  s_3dc4d43033fcf1::t_76dd3245e3c190 222,228-229,233-237,240-273,392,397-398,403-407,410-441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "140c08a35728083f347e6a5f74d13682268c4b61",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
