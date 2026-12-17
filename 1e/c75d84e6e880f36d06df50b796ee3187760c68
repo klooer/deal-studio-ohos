@@ -1,0 +1,26 @@
+tools/local-jev/hiai-gen.py
+  s_3dc4d43033fcf1::t_bfd8084f7cd4ab 138-140,448
+CLAUDE.md
+  s_3dc4d43033fcf1::t_2a87c923ac156e 248
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_c45e76cabc7023 1215-1258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "1ec75d84e6e880f36d06df50b796ee3187760c68",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
