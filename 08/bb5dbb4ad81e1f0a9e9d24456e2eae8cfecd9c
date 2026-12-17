@@ -1,0 +1,30 @@
+entry/src/main/ets/vera/VeraLocalNapi.ets
+  s_3dc4d43033fcf1::t_e10b002d2bd30f 31-33
+native/local-jev/src/laya.rs
+  s_3dc4d43033fcf1::t_4ddc86e6a93ef0 890-911,1040-1084
+native/local-jev/src/npu.rs
+  s_3dc4d43033fcf1::t_381c574c0a31a6 289-293,299,302,306,309-315
+tools/local-jev/hiai-gen.py
+  s_3dc4d43033fcf1::t_8d64f227e9596d 446-448,451-452,749,795-798,837-838,861-870,1102-1103,1153-1176
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_993ad130667a9e 1352-1353,1363-1409
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "08bb5dbb4ad81e1f0a9e9d24456e2eae8cfecd9c",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
