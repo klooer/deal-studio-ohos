@@ -1,0 +1,26 @@
+native/local-jev/src/laya.rs
+  s_3dc4d43033fcf1::t_a0b9222b5ced2b 709-720
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_b3dc918c7d39f1 1648-1670
+entry/src/main/ets/vera/VeraLocalNapi.ets
+  s_3dc4d43033fcf1::t_3ad9c9f57fc4e0 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "dd67d2842247bdf88c2d3efe34fd221e19d11ce5",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
