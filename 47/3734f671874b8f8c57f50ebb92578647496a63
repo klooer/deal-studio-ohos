@@ -1,0 +1,36 @@
+entry/src/main/cpp/napi_local_jev.cpp
+  s_3dc4d43033fcf1::t_18dc5115c2cfd2 162-174,184
+entry/src/main/cpp/types/liblocaljev/index.d.ts
+  s_3dc4d43033fcf1::t_aeed90edae752c 9-10
+entry/src/main/ets/entryability/EntryAbility.ets
+  s_3dc4d43033fcf1::t_cdd73700560980 2,1034-1042
+native/local-jev/include/local_jev.h
+  s_3dc4d43033fcf1::t_a9d9d05695204f 19
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_efbc10471dfa4b 1478-1505
+entry/src/main/ets/vera/VeraLocalNapi.ets
+  s_3dc4d43033fcf1::t_52e1dd5802f69b 31-32
+native/local-jev/src/laya.rs
+  s_3dc4d43033fcf1::t_7367943b385f22 858-863
+native/local-jev/src/lib.rs
+  s_3dc4d43033fcf1::t_efc19dc144c9f9 454-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "473734f671874b8f8c57f50ebb92578647496a63",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
