@@ -1,0 +1,26 @@
+native/local-jev/Cargo.toml
+  s_3dc4d43033fcf1::t_0808f2e751e9f2 12
+native/local-jev/src/laya.rs
+  s_3dc4d43033fcf1::t_761fe60ae9cb2d 278-288
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_fe95026e5bc292 1541-1569
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "0ab19a59e72f8a3530b3c8447ebd566f8e02dd83",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
