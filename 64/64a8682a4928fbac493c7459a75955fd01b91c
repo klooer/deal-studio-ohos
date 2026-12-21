@@ -1,0 +1,26 @@
+entry/src/main/ets/vera/VeraLocalNapi.ets
+  s_3dc4d43033fcf1::t_9f157f04802b46 47-51,54-57,59-64
+native/local-jev/src/npu.rs
+  s_3dc4d43033fcf1::t_3062ff11cb8330 95-97,154,158-160,165-169,207-212,215-218
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_1dc6fae5e31416 1704-1745
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "6464a8682a4928fbac493c7459a75955fd01b91c",
+  "prompts": {},
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "unknown"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 0,
+      "total_deletions": 0,
+      "overridden_lines": 0
+    }
+  }
+}
