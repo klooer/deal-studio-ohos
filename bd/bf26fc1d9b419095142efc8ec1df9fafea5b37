@@ -1,0 +1,850 @@
+docs/branch-comparison-main.html
+  s_3dc4d43033fcf1::t_3059d86c89739e 1-272,274-349
+  s_3dc4d43033fcf1::t_73b52f484c1b42 273
+docs/figures/1-system-map.svg
+  s_3dc4d43033fcf1::t_632b850e654c70 1-199
+docs/figures/2-catalogue.svg
+  s_3dc4d43033fcf1::t_3ca5ce9d5b90d7 1-77
+docs/figures/3-compiler.svg
+  s_3dc4d43033fcf1::t_4f509e94efb474 1-126
+docs/figures/4-generation.svg
+  s_3dc4d43033fcf1::t_24e8b185370985 1-182
+docs/figures/5-three-trees.svg
+  s_3dc4d43033fcf1::t_0e8b9395413cab 1-105
+docs/figures/6-runtime-loop.svg
+  s_3dc4d43033fcf1::t_ebf393c7b42770 1-154
+docs/runtime-sandbox-analysis.html
+  s_3dc4d43033fcf1::t_a18b221d590fb6 1-797
+docs/runtime-sandbox-analysis.md
+  s_3dc4d43033fcf1::t_838da9de22f4af 1-384
+docs/runtime-sandbox-hardening.md
+  s_3dc4d43033fcf1::t_c5989ab0aea14c 1-206
+entry/src/main/ets/components/LaunchTrust.ets
+  s_3dc4d43033fcf1::t_adba9a54f74d0c 21,27-28,30,32
+entry/src/main/ets/entryability/EntryAbility.ets
+  s_3dc4d43033fcf1::t_a1a5f4cc1e947a 6-9,23,26,40-46,68-77,81-97,114-142,149-150,152-155,157,162-182,186-216,244-245,270,283-288,679-682,684-687,689-699,737-741,757-759,772-774,892,894-895,906-909,911,981,1128-1139,1148,1154-1158,1162-1163,1167-1194,1196,1199-1206
+entry/src/main/ets/pages/GeneratePage.ets
+  s_3dc4d43033fcf1::t_b45936cf830b95 6,8-9,14-15,19,21,24,31-33,39,44,60,343,347,400-401,416,455-458,484,486-489,518-520,522,552-560,570,592,610-612,633-635,637,695,822-839,841,843-847,887,893,914,926,953,955-956,963-966,975-980,996-1001,1016,1022-1026,1039,1043-1050,1079-1084,1087,1089-1090,1092-1093,1122-1123,1126,1131-1132,1176,1184-1193,1207,1215-1219,1307-1308,1317,1321-1322,1338,1349-1374,1376,1380-1382,1384-1389,1418-1420,1422-1423,1428-1432,1476-1484,1560,1616,1731,1781-1789,1843-1844,1875,1879,1905,1952,1958,1964,2001,2016-2020,2033-2037,2046-2062,2083-2092,2132,2198,2294-2296,2306,2309,2314-2315,2322-2338,2342,2352-2353,2355-2363,2365-2371,2375-2377,2389,2404-2405,2411,2482-2492,2494-2544,2546-2549,2557,2560,2596,2610,2631-2636,2659-2663,2679-2680,2812,2915-2917,2919,3038-3039,3054,3056,3633-3634,3644-3645,3647,3794,3894-3907,3909,3911-3913,3921-3929,3964,3983-3984,3993-3997,4000-4001,4004-4005,4007-4008,4014-4018,4025,4030,4037,4065,4092,4106,4111-4113
+entry/src/main/ets/pages/SettingsPage.ets
+  s_3dc4d43033fcf1::t_0deb0d30ea234f 1,5-6,12-14,16-23,32,34,36-40,55,59-60,70,84,94-99,102-106,109-111,114-117,120-129,133-142,158-161,174,176-192,196,198-201,203-211,213,215-226,228-235,242,260-277,280-289,291-292,295-299,301-308,310-313,316-320,323-338,341-350,352,355-356,359-365,367,371-505,507-515,517-521,523,525-560,564,567-570,574,578
+entry/src/main/ets/vera/VeraSelector.ets
+  s_3dc4d43033fcf1::t_f4d6fbe893520a 22
+entry/src/main/ets/vera/codewriter/pipelines/widget/initial/Default.ets
+  s_3dc4d43033fcf1::t_1c3838c8e95ba9 1-32
+entry/src/main/ets/vera/codewriter/pipelines/widget/initial/Trained.ets
+  s_3dc4d43033fcf1::t_0c5ff10052db35 1-46
+entry/src/main/ets/vera/codewriter/pipelines/widget/repair/Default.ets
+  s_3dc4d43033fcf1::t_47bd0a17c3bea8 1-33
+entry/src/main/ets/vera/codewriter/pipelines/widget/repair/Trained.ets
+  s_3dc4d43033fcf1::t_09ef2d8f3fe6b5 1-47
+entry/src/main/ets/vera/codewriter/routing/CodeRequestRouter.ets
+  s_3dc4d43033fcf1::t_d5b672e243eb4d 1-513
+entry/src/main/ets/vera/codewriter/routing/implementations/CompactSectionRouter.ets
+  s_3dc4d43033fcf1::t_9aa37a4d8f2b55 1-22
+entry/src/main/ets/vera/codewriter/routing/implementations/DefaultCodeRequestRouter.ets
+  s_3dc4d43033fcf1::t_4039218fc51366 1-41
+entry/src/main/ets/vera/codewriter/routing/implementations/InstalledTrainedModelRouter.ets
+  s_3dc4d43033fcf1::t_b763f21e847e9a 1-3,5-6
+entry/src/main/ets/vera/codewriter/routing/implementations/ReplacementProgramRouter.ets
+  s_3dc4d43033fcf1::t_0c2e6a1aeea744 1-20
+entry/src/main/ets/vera/codewriter/routing/implementations/TrainedModelRouter.ets
+  s_3dc4d43033fcf1::t_05ea9cc2d58784 1-40
+entry/src/main/ets/vera/codewriter/tools/AppToolDeclarations.ets
+  s_3dc4d43033fcf1::t_24c26e8aab048e 1-49
+entry/src/main/ets/widget/CardModel.ets
+  s_3dc4d43033fcf1::t_8cf8822125cc79 141-172,179-180,261-262,266-284
+entry/src/main/ets/widget/CardView.ets
+  s_3dc4d43033fcf1::t_6425ea159d5acd 154-167,403
+entry/src/main/ets/widget/WidgetAction.ets
+  s_3dc4d43033fcf1::t_ffb0ea20127ab5 1-57
+entry/src/main/ets/widget/pages/LiveCard.ets
+  s_3dc4d43033fcf1::t_799856f5a5feca 3,5,14-18,51-54,57,71,74,77,105-124
+entry/src/main/resources/rawfile/local-model.json
+  s_3dc4d43033fcf1::t_57c37164c52180 1-17
+entry/src/main/resources/rawfile/local-requests.json
+  s_3dc4d43033fcf1::t_7c647e0c0ab1e8 1
+native/local-jev/README.md
+  s_3dc4d43033fcf1::t_1d76769e58bfa7 119
+tools/build-celia-intent-embeddings.py
+  s_3dc4d43033fcf1::t_ebf09ce95c6155 7-8,57
+tools/build-intent-embeddings.py
+  s_3dc4d43033fcf1::t_8e3ba4eb76c013 4-7
+tools/build-sdk-embeddings.py
+  s_3dc4d43033fcf1::t_66bb6c9410f639 5-9,70-71,74
+tools/codewriter-benchmarks/README.md
+  s_3dc4d43033fcf1::t_ae15cffebc43a3 1-302
+tools/codewriter-benchmarks/capture.js
+  s_3dc4d43033fcf1::t_eb342fbb06148d 1-43
+tools/codewriter-benchmarks/check-compact-section.js
+  s_3dc4d43033fcf1::t_24b484a5a40f45 1-48
+tools/codewriter-benchmarks/check-device.js
+  s_3dc4d43033fcf1::t_576a9a7199d982 1-122
+tools/codewriter-benchmarks/check-prepared.js
+  s_3dc4d43033fcf1::t_3b9a3fd2d03a7a 1-92
+tools/codewriter-benchmarks/check-protocol.js
+  s_3dc4d43033fcf1::t_e1f5003aa386e0 1-62
+tools/codewriter-benchmarks/check-suite.js
+  s_3dc4d43033fcf1::t_b035c43f812eac 1-45
+tools/codewriter-benchmarks/check.js
+  s_3dc4d43033fcf1::t_4f9c4c01cbeffd 1-93
+tools/codewriter-benchmarks/checks.js
+  s_3dc4d43033fcf1::t_1ac884571b3e2d 1-48
+tools/codewriter-benchmarks/codewriter-benchmarks.js
+  s_3dc4d43033fcf1::t_851d6cd193d3f0 1-9
+tools/codewriter-benchmarks/compact-example.js
+  s_3dc4d43033fcf1::t_73c3595d45e113 1-60
+tools/codewriter-benchmarks/compare-first-replies.js
+  s_3dc4d43033fcf1::t_0271f18b854c7d 1-31
+tools/codewriter-benchmarks/device-relay.js
+  s_3dc4d43033fcf1::t_5d908f7ea453b7 1-56
+tools/codewriter-benchmarks/device.js
+  s_3dc4d43033fcf1::t_cec775d721bb52 1-100
+tools/codewriter-benchmarks/fixture.js
+  s_3dc4d43033fcf1::t_4ba9bda32ee875 1-24
+tools/codewriter-benchmarks/lib.js
+  s_3dc4d43033fcf1::t_9b22d7bdfcbb02 1-93
+tools/codewriter-benchmarks/local-model.js
+  s_3dc4d43033fcf1::t_9a4a84bfeb0eba 1-27
+tools/codewriter-benchmarks/pipeline-runner.js
+  s_3dc4d43033fcf1::t_ccbce322f01304 1-12
+tools/codewriter-benchmarks/production-adapter.js
+  s_3dc4d43033fcf1::t_a339f942ee6345 1-43
+tools/codewriter-benchmarks/protocol.js
+  s_3dc4d43033fcf1::t_a5e18f3ed3b6e4 1-14
+tools/codewriter-benchmarks/report.js
+  s_3dc4d43033fcf1::t_08542b6fac666e 1-47
+tools/codewriter-benchmarks/requests.json
+  s_3dc4d43033fcf1::t_f5402e50691c15 1-212
+tools/codewriter-benchmarks/run.js
+  s_3dc4d43033fcf1::t_f1b40fab7f1dcb 1-39
+tools/codewriter-benchmarks/suite/cases/el-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_8fa4cb95cbe4f6 1-49
+tools/codewriter-benchmarks/suite/cases/el-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_bb5b50e0cd07d4 1-54
+tools/codewriter-benchmarks/suite/cases/el-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_08fb06e667fd91 1-49
+tools/codewriter-benchmarks/suite/cases/gs-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_17f8870613e32a 1-54
+tools/codewriter-benchmarks/suite/cases/gs-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_a11841f47986cc 1-69
+tools/codewriter-benchmarks/suite/cases/gs-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_a343a3ffc834f3 1-44
+tools/codewriter-benchmarks/suite/cases/hc-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_68f03fb4b3fd1b 1-34
+tools/codewriter-benchmarks/suite/cases/hc-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_2007222084b479 1-44
+tools/codewriter-benchmarks/suite/cases/hc-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_1c08d7481aafe4 1-59
+tools/codewriter-benchmarks/suite/cases/hf-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_55908312aaa985 1-34
+tools/codewriter-benchmarks/suite/cases/hf-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_a84b16594524ae 1-44
+tools/codewriter-benchmarks/suite/cases/hf-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_1277de5a61cc38 1-49
+tools/codewriter-benchmarks/suite/cases/pf-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_f1d14aad56aac6 1-69
+tools/codewriter-benchmarks/suite/cases/pf-03-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_edd6d694d3a2bd 1-64
+tools/codewriter-benchmarks/suite/cases/pf-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_5032fca8ed6914 1-54
+tools/codewriter-benchmarks/suite/cases/pt-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_b84c6294b9dc4d 1-54
+tools/codewriter-benchmarks/suite/cases/pt-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_ecd3d42aa1b885 1-44
+tools/codewriter-benchmarks/suite/cases/pt-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_96908037310083 1-59
+tools/codewriter-benchmarks/suite/cases/sc-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_a20fc8b0b03283 1-44
+tools/codewriter-benchmarks/suite/cases/sc-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_21da4dd3e560f5 1-54
+tools/codewriter-benchmarks/suite/cases/sc-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_1e016c9c0addb4 1-69
+tools/codewriter-benchmarks/suite/cases/si-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_f30f28df42c3d6 1-44
+tools/codewriter-benchmarks/suite/cases/si-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_27a602f81d558f 1-44
+tools/codewriter-benchmarks/suite/cases/si-05-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_751499fc62f6c3 1-59
+tools/codewriter-benchmarks/suite/cases/tp-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_1b062e13521422 1-44
+tools/codewriter-benchmarks/suite/cases/tp-02-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_6b6b43a6949470 1-54
+tools/codewriter-benchmarks/suite/cases/tp-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_190667a089c522 1-49
+tools/codewriter-benchmarks/suite/cases/ts-01-terse/checkpoint.json
+  s_3dc4d43033fcf1::t_b85e6fc0b8a726 1-59
+tools/codewriter-benchmarks/suite/cases/ts-04-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_a377d97c052f31 1-51,53-54
+tools/codewriter-benchmarks/suite/cases/ts-06-descriptive/checkpoint.json
+  s_3dc4d43033fcf1::t_f1e5444c521fad 1-44
+tools/codewriter-benchmarks/suite/manifest.json
+  s_3dc4d43033fcf1::t_6322e7ff41ba94 1-162
+tools/codewriter-benchmarks/suite/workflow-lock.json
+  s_3dc4d43033fcf1::t_92a4b826c65347 1-1017
+tools/codewriter-benchmarks/validate-writer.js
+  s_3dc4d43033fcf1::t_8be02abf1da02e 1-29
+tools/codewriter-benchmarks/worker.js
+  s_3dc4d43033fcf1::t_bee8639a5eb8dc 1-18
+tools/codewriter-benchmarks/writer.js
+  s_3dc4d43033fcf1::t_27e34369afef8f 1-60
+tools/codewriter-benchmarks/writers/cloud-compact-section.json
+  s_3dc4d43033fcf1::t_637514e1bb5034 1-8
+tools/codewriter-benchmarks/writers/cloud-production.json
+  s_3dc4d43033fcf1::t_441bfc18bcf0fa 1-8
+tools/codewriter-benchmarks/writers/device-local-model.json
+  s_3dc4d43033fcf1::t_0a5750f18d0c53 1-7
+tools/codewriter-benchmarks/writers/host-compact-section.json
+  s_3dc4d43033fcf1::t_4eb60cb01f2554 1-9
+tools/codewriter-benchmarks/writers/host-default.json
+  s_3dc4d43033fcf1::t_2240771e217072 1-9
+tools/codewriter-benchmarks/writers/host-local-model.json
+  s_3dc4d43033fcf1::t_d7b1291e86d2ae 1-11
+tools/codewriter-benchmarks/writers/host-small-default.json
+  s_3dc4d43033fcf1::t_207810dc3d542d 1-9
+tools/eval-sdk-selection.py
+  s_3dc4d43033fcf1::t_2525471cbbabfc 23,42,46,55,109-118
+tools/intent-import.py
+  s_3dc4d43033fcf1::t_11a6ba85369e59 348-351,353,357,359-361,366-367,369-370,381-383,391-392,398-409,456-458
+tools/llama-chat-test.cpp
+  s_3dc4d43033fcf1::t_e010e52b87a28a 1-228
+tools/llama-chat-test/CMakeLists.txt
+  s_3dc4d43033fcf1::t_aa7f8aad2becf7 1-23
+tools/local-jev/shared_q8/benchmark.py
+  s_3dc4d43033fcf1::t_6c79aea8ab88ba 1-106
+tools/local-jev/shared_q8/inputs/requests.json
+  s_3dc4d43033fcf1::t_47ddccd417ba09 1-1035
+tools/local-jev/shared_q8/inputs/saved-jev.json
+  s_3dc4d43033fcf1::t_06277d6a11883a 1-265
+tools/local-jev/shared_q8/manifest.json
+  s_3dc4d43033fcf1::t_2227a26758bac6 1-57
+tools/local-jev/shared_q8/prepare.py
+  s_3dc4d43033fcf1::t_6d7198e3c0e506 2-6,9-136,139-140
+tools/local-jev/shared_q8/reproduce.sh
+  s_3dc4d43033fcf1::t_4fa35a2cc206da 1-20
+tools/local-jev/shared_q8/requirements.txt
+  s_3dc4d43033fcf1::t_8ad069547bb9a2 1-25
+tools/local-jev/shared_q8/train.sh
+  s_3dc4d43033fcf1::t_cebcf9752d6bf2 1-70
+tools/vera-harness/README.md
+  s_3dc4d43033fcf1::t_5985e546826fa1 13-24
+tools/vera-harness/agent-check.js
+  s_3dc4d43033fcf1::t_b63ccd805c56f9 9,148-192,412-432,474,476,486-488,513-593
+tools/vera-harness/agent-run.js
+  s_3dc4d43033fcf1::t_4b2bca139d5336 23,42-49,85-95,117-119,140-143,145-146,149,152,164,195-200,209-253,257-258,260-267,278,280-281,285-286,351,355-356,367,378-405,440,452,455-457,463
+tools/vera-harness/align-agent-check.js
+  s_3dc4d43033fcf1::t_ee3f201029e6ec 69,285
+tools/vera-harness/align-check.js
+  s_3dc4d43033fcf1::t_e277845703977a 1-2,8,59,61,64,66,69-78
+tools/vera-harness/align-lib.js
+  s_3dc4d43033fcf1::t_c8faa9d75b3124 1,8,10,92-94,108,114,121-122,125-126,130
+tools/vera-harness/align-run.js
+  s_3dc4d43033fcf1::t_6d65bcf29c47e2 3,6-7,64,67-69,87,90
+tools/vera-harness/app-actor-check.js
+  s_3dc4d43033fcf1::t_c3583eb279d648 6-8,12-13,15-25,27-54,62,74-103,125,137,283-285,287,324-327,330,336,338,344,350,361,367,387,390,393,395,398-416,419,421-422,426,428-429,433-436,444-445,447-452,455-458,461-462,465-468,470-501,504,506-509,511-515,518,520-525,530-531,534,538,540-547,549,559,561-563,565-567,569-574,579,581,583-584,589-593,595-597,601-602,604,607-613,615,617,619-622,624,628-630,632,634-637,640,645,647,651-652,656-661,664,666,668-669,673-676,680,682-683,685-688,691,693,695-696,700,702-704,706-709,711-712,714-717,719-721,725,727-736,738-741,743,745-746,750,752-753,756-759,763-765,768-769,772,774,777-780,785,787,789,793,795,797-798,800-802,806,808,810-811,815-816,826,828,831,834-835,839,841-844,846-848,851-856,861,863-864,867-870,872-875,877-878,880-881,884,886-887,889-892,898,901,903,910-911,917,920,923,925-926,930,932,934-935,938-939,941-945,947-949,951-952,954,956-957,961,963,965-966,968-970,973-974,976,978-982,986,990-991,994,997-998,1002-1004,1006,1008,1010,1012,1017,1020-1021,1023-1031,1033-1035,1038-1039,1041-1043,1045-1046,1048-1049,1051,1054,1056,1060-1066,1070-1071,1077,1079,1081-1087,1089,1094-1095,1098,1102,1106-1107,1111-1116,1119,1124,1126,1135,1137-1139,1141-1142,1145-1147,1150,1152,1155,1157-1158,1161,1164,1166,1171-1173,1175-1176,1178,1180,1182-1186,1189,1192-1199,1202-1206,1211,1215-1216,1219-1222,1225-1226,1229,1231,1233,1235-1239,1242-1246,1248-1285,1288-1409,1411-1412,1414-1418,1420,1424-1437,1443,1445-1446,1449-1655,1657-1923,1925-1950,1952-3460,3462-3478,3480-3482,3484-3485,3487
+tools/vera-harness/app-plan-check.js
+  s_3dc4d43033fcf1::t_8949f514c0466b 6,70-76,123-131,215-236
+tools/vera-harness/caller-snapshot-check.js
+  s_3dc4d43033fcf1::t_a1e095a2c9bc5e 49,61,63
+tools/vera-harness/capability-check.js
+  s_3dc4d43033fcf1::t_9a52ba99df963f 2-3,13,16,18-25,27-35,37,41,52,56-64,71-142,145-223,226,231,237-258,266,268-270,296,302-319,332,335
+tools/vera-harness/chat-handoff-check.js
+  s_3dc4d43033fcf1::t_2ce48110898d97 19,35,47,52-54,141,165-166,184,190,193,196,212,214,219,226,231-234,240,245,264-294,297,301-302,307-308,312,317,324,340,349,356,364,368,373,380,396,400,405
+tools/vera-harness/codeask-test-loader.js
+  s_3dc4d43033fcf1::t_0fffd848691e87 1-23,25-29,31-38,40,42
+tools/vera-harness/codewriter-boundary-check.js
+  s_3dc4d43033fcf1::t_fd0af356bb9942 1-21
+tools/vera-harness/codewriter-contract-check.js
+  s_3dc4d43033fcf1::t_1da6c398dfe987 1-182
+tools/vera-harness/codewriter-pipeline-check.js
+  s_3dc4d43033fcf1::t_6559705087867d 1-113
+tools/vera-harness/codewriter-response-check.js
+  s_3dc4d43033fcf1::t_9c7e3b183bd5f8 1-60
+tools/vera-harness/codewriter-response-type-check.js
+  s_3dc4d43033fcf1::t_d7581c464d350a 1-89
+tools/vera-harness/composition-check.js
+  s_3dc4d43033fcf1::t_68790a8a9022d8 20-22,44,55,79,109,112,114,116
+tools/vera-harness/dead-input-check.js
+  s_3dc4d43033fcf1::t_d901e93c74123f 5
+tools/vera-harness/deepseek-guard-check.js
+  s_3dc4d43033fcf1::t_94a51a868d9476 35,38,40,228,239,244,279,311,349,377,394,409,421,457,466,470-474,479-481,485-486,488-489,494-496,501-596,601,607,617,629-701,703,705-706
+tools/vera-harness/expected-function-hole-prompt.js
+  s_3dc4d43033fcf1::t_8ada59db90edbf 1-26
+tools/vera-harness/fixtures/edit-request.txt
+  s_3dc4d43033fcf1::t_6ba4c896ab6854 1-40
+tools/vera-harness/fixtures/qwen2.5-chat-template.jinja
+  s_3dc4d43033fcf1::t_0dee4047c2c963 1-54
+tools/vera-harness/fixtures/qwen3.5-chat-template.jinja
+  s_3dc4d43033fcf1::t_4956148f4d231b 1-154
+tools/vera-harness/fixtures/widget-frame-baseline.json
+  s_3dc4d43033fcf1::t_e17b7b566f47a0 1-4241
+tools/vera-harness/function-hole-fixture.js
+  s_3dc4d43033fcf1::t_5b1816290e62b6 1-12
+tools/vera-harness/gfx-check.js
+  s_3dc4d43033fcf1::t_9840b581619cbe 10-596,945-1102,1104-1105
+tools/vera-harness/hole-check.js
+  s_3dc4d43033fcf1::t_d025718b5c693f 11-18
+tools/vera-harness/hole-provider-check.js
+  s_3dc4d43033fcf1::t_bb3b3cdba0ad44 4-6,8-15,17-26,28-96,98,100
+tools/vera-harness/hole-run.js
+  s_3dc4d43033fcf1::t_e3ca60038484cc 20-23,123,129-131
+tools/vera-harness/host-effects-check.js
+  s_3dc4d43033fcf1::t_67e61549a1cc63 6,8-9,23-26,28-35,59,73-81,197,208-209,212,214,221,238-251,313-317,341,345,369-398,402-403,414,442,456,469,473,476,482,515,535,588,608,627,665,690,704,720,725,736,755,779,781,799,817-818,822,831,857,882,891-893,896,898-900,906,908,915,925-927,931-932,934-936,938,940,965,980,996-1001,1016,1032,1044,1074,1191,1204,1218,1240,1267,1288,1298-1299,1356,1378,1439,1460,1490,1531-1532,1553,1626-3449
+tools/vera-harness/host-lookup.js
+  s_3dc4d43033fcf1::t_1fd7c52038e460 2,7,161,166-169,175,178-193,196,208,215
+tools/vera-harness/in-process-host-check.js
+  s_3dc4d43033fcf1::t_f784e5f638e8a1 6-8,17-29,31-78,86,96-128,137-139,142-144,344-347,349-350,355,373-387,398,460,477-479,517,519,522,525,531,533-536,538-541,591,597-599,606,609-624,662,671,679,686-689,691-692,703,708-711,722-723,726-727,730,733-734,741,775,787,791,794-798,800-801,824,840,861,872,893,908,914-915,919-926,928-933,962,966-968,971,983,997-999,1001-1006,1008,1026,1039,1044-1048,1053-1054,1056,1058-1062,1104-1107,1126,1142,1172,1186,1189,1206,1210,1226,1230,1235-1245,1247-1248,1252-1315,1321,1330,1332,1356-1357,1359,1368,1385,1401,1418,1434,1458,1480,1503,1507,1523,1540-1545,1555,1561-1562,1581,1591,1598,1601,1608,1614,1616,1622,1629,1633,1635,1638-1655,1657,1659-1665,1672-1674,1676-1677,1681-1682,1686-1687,1691,1693,1696,1699-1701,1708-1710,1712-1713,1718-1719,1722-1723,1726-1727,1738-1739,1743-1744,1748-1749,1752-1753,1757,1763-1764,1767-1768,1773,1776-1777,1780-1781,1783,1794-1796,1798,1800,1803,1806,1808-1809,1812-1813,1815,1821-1824,1826,1830,1834-1835,1837-1838,1842,1845-1846,1849-1854,1856-1857,1866-1867,1870,1876,1882-1883,1886-1887,1895-1896,1899,1907,1910-1911,1915-1916,1919-1920,1922,1928-1930,1933-1934,1938-1939,1941-1942,1947-1948,1950-1951,1954-1955,1957-1959,1962,1967-1969,1976,1980,1990,2011,2019-2109,2112,2117,2120-2135,2141,2149,2160,2189,2199,2202-2205,2236,2262,2279-2281,2284-2285,2287-2288,2290-2291,2293,2296-2297,2303,2306,2330,2341,2344,2365-2368,2374,2377,2383,2390-2392,2394-2398,2400-2414,2416,2428,2437,2439,2455,2483,2488-2492,2500,2503,2508,2513-2514,2518-2520,2531,2535,2537,2544-2545,2550-2551,2556-2558,2571,2575-2576,2581-2583,2585-2586,2597,2599,2603,2606,2609-2613,2638-2641,2644,2661,2680,2712,2714-2716,2723,2736,2739,2745,2756-2757,2764,2832,2836,2839-2843,2846-2847,2864-2867,2869,2871,2885-2887,2890-2896,2900-2901,2910,2915,2919-2928,2930-2938,2947,2952-2953,2955-2956,2962,2968-2986,2994,3001-3002,3005-3007,3011,3014,3017,3021,3026,3030-3031,3035-3036,3039,3048,3064,3075,3078,3082,3084-3086,3089,3091,3093-3389,3392-5873,5894,5896-5899,5905-5908,5938
+tools/vera-harness/intent-call-hint-check.js
+  s_3dc4d43033fcf1::t_60e995bdbf01e8 1-6,9-10,12-22,25-28,30-32,34-41,43-56,58-70,72-96,98
+tools/vera-harness/intent-catalog-file-check.js
+  s_3dc4d43033fcf1::t_e2bcaf9d1f6ed5 1-27
+tools/vera-harness/intent-pool-check.js
+  s_3dc4d43033fcf1::t_93f12bcf0350b5 1-158
+tools/vera-harness/live-form-check.js
+  s_3dc4d43033fcf1::t_fa5d60743cbb84 5-16,18-57,59-82,84-86,88-89,92-114,116-2664,2668-2822,2825-2929,2933-2996,2999,3001,3005-3013,3016-3024,3027-3030,3033-3034,3036-3043,3046-3050,3052-3065
+tools/vera-harness/live-widget-check.js
+  s_3dc4d43033fcf1::t_76da60ed108ffa 15-16,76-113,168-210,222,563
+tools/vera-harness/local-model-check.js
+  s_3dc4d43033fcf1::t_5448aa9a9e7503 1-588
+tools/vera-harness/local-passthrough-check.js
+  s_3dc4d43033fcf1::t_85347559871223 1-4,7-8,10-23,25-29,32,34-36,38-40,42-43,45-133
+tools/vera-harness/local-signatures-check.js
+  s_3dc4d43033fcf1::t_fb683eaa3e1e31 1-109
+tools/vera-harness/lookup-text-check.js
+  s_3dc4d43033fcf1::t_b4af44a89a95ed 1-145
+tools/vera-harness/manifest.js
+  s_3dc4d43033fcf1::t_5cf8e7aa4af6b9 75-80
+tools/vera-harness/metrics-check.js
+  s_3dc4d43033fcf1::t_fa56cd2507ba51 58
+tools/vera-harness/needs-choose-check.js
+  s_3dc4d43033fcf1::t_f6f8710c725ea5 7,21,140,334,366-371,375-379,402-403,405
+tools/vera-harness/observed-codewriter-check.js
+  s_3dc4d43033fcf1::t_d6578092ca8d74 1-57
+tools/vera-harness/observed-codewriter.js
+  s_3dc4d43033fcf1::t_79838754c63617 1-61
+tools/vera-harness/prepared-methods-check.js
+  s_3dc4d43033fcf1::t_a3bcc72e4b6d22 1-72
+tools/vera-harness/preview-fixture.js
+  s_3dc4d43033fcf1::t_27cf6e498b268d 7,38-45,53,56-62,86
+tools/vera-harness/preview-host-check.js
+  s_3dc4d43033fcf1::t_6fab40c80f84a3 28-35,37-51,125,141-146,223,228-231,242,269,416,421,438-443,454-455,471-472,486-491,494-495,499-576,591,603,615-625,640-644,660,667,695-714,1111-1572,1583,1609,1636,1678-1680,1682-1683,1693-1730,1740-1745,1763,1765,1767-1778,1786,1845,1851,1873,1875,2007,2014-2015,2049-2059,2061,2103,2115-2116,2119,2121-2131,2169-2180,2182,2206-2207,2253-2264,2266,2319-2320
+tools/vera-harness/production-route-check.js
+  s_3dc4d43033fcf1::t_6a01abc6e04815 1-97
+tools/vera-harness/program-pipeline-check.js
+  s_3dc4d43033fcf1::t_84b999a8dd3b27 1-74
+tools/vera-harness/project-delete-check.js
+  s_3dc4d43033fcf1::t_f5272a37f9f95e 6-32,36-38,40,50,52-62,75,95-100,112,119,122-134,150-156,175,192-200,206,233,262-263,265,269-295,308-309,312-317,321-322,326,330-332,338,342-347,365-366,369-378,382-396,400,404-407,412,417-424,433-434,438-439,443-445,453,457,460-462,467-468,479,483,485,490,495,497-498,506,517-553,557-564,566-582,587,589-592,597,599-603,612-613,619-621,624,628-629,632,636-644,650-671,673,677,693-694,696-751,755-758,772,774,781-1354
+tools/vera-harness/prompt-check.js
+  s_3dc4d43033fcf1::t_cb28f1316374ec 38-42,165,169,219,226,233,242,245,249-250,252-254,260,263,303,326,348,350,359,362-368,385,389-391,396-399,402,404,407-408,410-411,416,440,443,450-455,459-478,542,668-731,764-765,767,782,784,787
+tools/vera-harness/qwen-template-check.js
+  s_3dc4d43033fcf1::t_5e01801b507422 1-7,12,15,17-18,20-24,26-37,39-58,60-98,100-101,103-147
+tools/vera-harness/qwen-template-render.py
+  s_3dc4d43033fcf1::t_7e16b41d34275b 2,4,6-9,12,14,17-31,35-54
+tools/vera-harness/record-check.js
+  s_3dc4d43033fcf1::t_aa34e2023f5754 116,121
+tools/vera-harness/runtime-messages-check.js
+  s_3dc4d43033fcf1::t_c2dd832571fb93 25-29,35-39,51-52,58-63,65-69,100-103,105,107,109,114-115,140-141,155-157,160-163,224-238,244-251
+tools/vera-harness/scene-hole-check.js
+  s_3dc4d43033fcf1::t_a618de2785ba7b 9
+tools/vera-harness/search-threshold-run.js
+  s_3dc4d43033fcf1::t_d5d38b434037ad 1-108
+tools/vera-harness/section-fill-check.js
+  s_3dc4d43033fcf1::t_502cbca666d55f 9-10,102
+tools/vera-harness/selector-settings-check.js
+  s_3dc4d43033fcf1::t_e68e8794d8e605 17
+tools/vera-harness/smoke-check.js
+  s_3dc4d43033fcf1::t_9bb16231d558db 9-11,121-1912
+tools/vera-harness/source-loader.js
+  s_3dc4d43033fcf1::t_9748de6f60c328 8-18,37-47
+tools/vera-harness/stage-trace-baseline-check.js
+  s_3dc4d43033fcf1::t_074fd77f327db6 6,73-231
+tools/vera-harness/stage-trace-check.js
+  s_3dc4d43033fcf1::t_c631195ddf5e44 11-24,139-159,180-187,190,194,196-199,201-233,238-239,246,249,251,257-280,284-285,339-425,624,627-628,632,642-645,663,674,678,687-688,757,776,808,813-815,819-822,826,829-830,835,856-859,870,878,881-882,970-971,985,987,989-990,1020-1021,1024-1038,1040-1067,1069-1089,1094-1097,1117
+tools/vera-harness/state-carry-check.js
+  s_3dc4d43033fcf1::t_0c988dce56a94f 86-4854
+tools/vera-harness/state-io-check.js
+  s_3dc4d43033fcf1::t_573373162c874c 1-3053
+tools/vera-harness/state-manager-check.js
+  s_3dc4d43033fcf1::t_55aa3eadbe2922 1-2837
+tools/vera-harness/surface-edit-check.js
+  s_3dc4d43033fcf1::t_c74f85f46eb86f 8
+tools/vera-harness/surface-route-check.js
+  s_3dc4d43033fcf1::t_f0297363160e43 8,154-164
+tools/vera-harness/template-content-check.js
+  s_3dc4d43033fcf1::t_df650b864bf4b2 50,58
+tools/vera-harness/template-fixture.js
+  s_3dc4d43033fcf1::t_0e4734be531e96 9,85
+tools/vera-harness/template-suite.js
+  s_3dc4d43033fcf1::t_c2f1624ca89d97 7,775-781
+tools/vera-harness/trained-local-inference.js
+  s_3dc4d43033fcf1::t_d57b4bfb6805b5 1-33
+tools/vera-harness/visual-check.js
+  s_3dc4d43033fcf1::t_2a8633356fa0c2 26-27,56-57,59-83,87,89-95,101,106-110,112,116,119,125-136,436,448-457,481,493-494,669-679,691-693,715-724,817,829,868,873,928,1311,1406-1407,1430-1431,1465,1580-1583,1613-1614,1617,1755,2056-2058,2087,2329
+tools/vera-harness/widget-frame-builder-check.js
+  s_3dc4d43033fcf1::t_974e9a1dbbad9a 1-589
+tools/vera-harness/widget-frame-golden.js
+  s_3dc4d43033fcf1::t_0aa68b51c38273 1-171
+tools/vera-harness/widget-launch-check.js
+  s_3dc4d43033fcf1::t_b566f03f3defa9 7-10,19,22-23,44-45,47-49,59-83,86,89-123,125-127,131,135,137-138,146,250-251,285,306,345,397-699,702-704,1131,1185,1190
+tools/vera-harness/widget-refine-check.js
+  s_3dc4d43033fcf1::t_00aee3be30c7c2 3,23-33,43,52,358-378,413,425,435,504,531-532,538,547,550-551,555-556,572-573,577,584,598-599,607,611-618,624,639,653,657,697,716
+tools/vera-harness/world-check.js
+  s_3dc4d43033fcf1::t_cdcc8ea7267642 10-131,345-591,2203
+tools/vera-harness/writer-parity-check.js
+  s_3dc4d43033fcf1::t_33ec00fcc8e601 1-54
+tools/vera-harness/writer-provider-check.js
+  s_3dc4d43033fcf1::t_be637a75c626ad 1-109
+tools/vera-harness/writer-transport.js
+  s_3dc4d43033fcf1::t_cb8170243d6f5e 1-37
+CHANGELOG.md
+  s_3dc4d43033fcf1::t_14308625450907 3-32,39-55
+CLAUDE.md
+  s_3dc4d43033fcf1::t_4b1aa9e56e95f3 35-42,138-172,256-257
+README.md
+  s_3dc4d43033fcf1::t_391f981a7dd00f 63,65-68,70-71
+docs/agent.md
+  s_3dc4d43033fcf1::t_228a41323f6aff 210,251,274-275
+docs/architecture-analysis.html
+  s_3dc4d43033fcf1::t_51af0f4a003c87 1-2265
+docs/architecture-analysis.md
+  s_3dc4d43033fcf1::t_fc8e7538da50a0 1-1054
+docs/architecture-analysis.zh-CN.html
+  s_3dc4d43033fcf1::t_945834bd8c4076 1-1855
+docs/architecture-analysis.zh-CN.md
+  s_3dc4d43033fcf1::t_8daeb264372ef6 1-641
+docs/architecture-overview.html
+  s_3dc4d43033fcf1::t_f55b56cf424c47 1-1113
+docs/architecture-overview.md
+  s_3dc4d43033fcf1::t_0481dfbcaca872 1-170
+docs/architecture-overview.zh-CN.html
+  s_3dc4d43033fcf1::t_b7095e23d8e6e3 1-1117
+docs/architecture-overview.zh-CN.md
+  s_3dc4d43033fcf1::t_7b8425c37cbde3 1-171
+docs/chat-widget-verification.md
+  s_3dc4d43033fcf1::t_4a20b17be63457 28
+docs/code-writers.md
+  s_3dc4d43033fcf1::t_fe8959420e1a34 1-80
+docs/embeddings-benchmark.md
+  s_3dc4d43033fcf1::t_eca98154eb52c4 3-5
+docs/intents-design.md
+  s_3dc4d43033fcf1::t_51b49d842d0441 3-20
+docs/live-sources.md
+  s_3dc4d43033fcf1::t_42a02be5da006b 93-99,155-157
+docs/live-widget-proof.md
+  s_3dc4d43033fcf1::t_89a68d2afb92ec 14-16,28-33,47-54,97,102,116-123,194-196,216-217,293,313-315,454-461,611-613
+docs/local-jev-shared-q8-reproduction.md
+  s_3dc4d43033fcf1::t_68ba43b12ab304 9-12,15-16,71
+docs/prompts/intent-coverage.md
+  s_3dc4d43033fcf1::t_76ac75650ac486 33-38
+entry/build-profile.json5
+  s_3dc4d43033fcf1::t_b1d47239d2384a 1,6
+entry/src/main/cpp/CMakeLists.txt
+  s_3dc4d43033fcf1::t_99355bdcec9bfb 60-63
+entry/src/main/cpp/llama_chat.h
+  s_3dc4d43033fcf1::t_49b0f6ef2a6bcb 1-315
+entry/src/main/cpp/napi_llama.cpp
+  s_3dc4d43033fcf1::t_9b9a8acd82ee36 2-5,26,30-31,100-103,114,116-123,130,213-215,372-580,586-587,589-591,623-626
+entry/src/main/cpp/types/libllama/index.d.ts
+  s_3dc4d43033fcf1::t_b4bcecf2c2ec28 6-22
+entry/src/main/ets/components/ProjectRows.ets
+  s_3dc4d43033fcf1::t_933801f6f22312 3-5,14,30-65,120
+entry/src/main/ets/components/VeraPreview.ets
+  s_3dc4d43033fcf1::t_14ead675ace5d4 35-36,65,67,69,72,75,77,79,81-82,91,94,98,100-101,132-135,501,543-544,550,556,561-562,567,784-785,824-888,896,902,917-923,926,928,930-932,947-960,965,967-970,990,995-996,1009-1013,1021,1033,1047-1048,1060-1062,1085,1088,1090,1100-1101,1113,1139,1147-1150,1211-1214,1652-1673,1724-1731,3115,3230,3265,3335
+entry/src/main/ets/components/VeraWorld3D.ets
+  s_3dc4d43033fcf1::t_0d5b5896917291 119-145,147-148
+entry/src/main/ets/formability/VeraFormAbility.ets
+  s_3dc4d43033fcf1::t_ab25173e64612c 1,4-11,14-16,19-50,54-55,58-60,62-75,78,83-84,86-96,102-107,110-113,115-127
+entry/src/main/ets/pages/AppShell.ets
+  s_3dc4d43033fcf1::t_374f017f5411a0 33,35
+entry/src/main/ets/pages/AppsPage.ets
+  s_3dc4d43033fcf1::t_ad7f2374838a16 6,17-18,20,33-47,53-58,70,100
+entry/src/main/ets/pages/Index.ets
+  s_3dc4d43033fcf1::t_3a7757ba6c9427 8,33,38-39,73,84-94,272-275,360-363,380,404
+entry/src/main/ets/pages/ProjectPage.ets
+  s_3dc4d43033fcf1::t_1a8ce5bc41c142 3,11,14,18,41,52-54,69,72,126-132,140,144,146-147,162-163,174-187,189,191-192,194,196-214,451-452,454-455,467,478-482,485,495,506,509-514,538-539,546-548,556-561,569-570,588,603-606,608-619,621-622,624-629,691,994-996,999-1009,1122,1185
+entry/src/main/ets/pages/RunnerPage.ets
+  s_3dc4d43033fcf1::t_f400d9dd1523bd 6,11,25,30,56-80,117,123,126-127
+entry/src/main/ets/pages/WidgetBindPage.ets
+  s_3dc4d43033fcf1::t_d8a660fb44b949 9,64,66,77,98
+entry/src/main/ets/runtime/AppActor.ets
+  s_3dc4d43033fcf1::t_1472270f434912 1,3,8-11,13-987,990-991,993,995-1003,1006-1046,1051-1053,1055,1063-1073,1081-1084,1087-1096,1098,1101-1109,1112-1113,1116-1141,1145-1149,1152-1163,1166-1167,1169-1175,1179-1180,1182-1186,1190-1229,1231-1249,1251-1354,1356-1388,1392-1545,1558-1566,1569-1594,1600,1606,1611,1614-1618,1620-1633,1635,1637,1640-1641,1644-1645,1648-1658,1661-1669,1672-1675,1678-1679,1682-1689,1692-1695,1698-1699,1702-1704,1707-1735,1738-1761,1764-1765
+entry/src/main/ets/runtime/CommitPolicy.ets
+  s_3dc4d43033fcf1::t_42921031224285 1-80
+entry/src/main/ets/runtime/HostPublication.ets
+  s_3dc4d43033fcf1::t_fdcc39e048ed77 1-324
+entry/src/main/ets/runtime/HostRecords.ets
+  s_3dc4d43033fcf1::t_0600dcb4450aa6 1-154
+entry/src/main/ets/runtime/HostTurnResult.ets
+  s_3dc4d43033fcf1::t_df8f870a77c2c7 1-14
+entry/src/main/ets/runtime/HostWidgetEvents.ets
+  s_3dc4d43033fcf1::t_09f726bff772a8 1-550
+entry/src/main/ets/runtime/InProcessHost.ets
+  s_3dc4d43033fcf1::t_489ce8e1d90e1d 1-6,8-9,11-12,16-33,36-39,41-42,45-46,54-55,57-59,61-63,65-66,68-69,72-76,79-80,82-83,86,99-119,121-262,272-276,278-280,286,294-296,299-301,307-308,315-317,321,327,330-331,338-349,381-384,461-564,577-578,590-591,646-679,692-716,723,725,728-738,741-744,747-750,807-810,815-818,824-825,883-886,972,977-989,995,1001,1005-1032,1042-1047,1051,1061,1066-1108,1111-1182,1190,1193,1196-1197,1199-1200,1205-1210,1212,1215,1223,1226,1228,1230,1235-1238,1242-1254,1256,1261-1265,1267-1268,1273,1275-1279,1283-1286,1291,1293-1307,1309-1344,1346-1352,1355,1378-1381,1388-1486,1488-1498,1500-1527,1529-1531,1534-1536,1538-1561,1571,1577,1579-1580,1583,1587-1595,1607-1650,1652-1654,1656-1666,1671-1673,1675-1683,1687-1698,1701-1704,1706-1708,1711-1712,1714-1718,1723,1725-1778,1780-1789,1798,1803-1815,1822-1832,1847-1854,1881-1882,1894,1897-1907,1910-1962,1966,1968,1970-1973
+entry/src/main/ets/runtime/StateCleanupTaskPool.ets
+  s_3dc4d43033fcf1::t_f21670cc0d7414 1-137
+entry/src/main/ets/runtime/StateFileFormat.ets
+  s_3dc4d43033fcf1::t_fcd336ec6b9318 1-292
+entry/src/main/ets/runtime/StateFormat.ets
+  s_3dc4d43033fcf1::t_7d39a2757e42a5 1-43
+entry/src/main/ets/runtime/StateIo.ets
+  s_3dc4d43033fcf1::t_fe4b2d3a632494 1-1010
+entry/src/main/ets/runtime/StateIoTaskPool.ets
+  s_3dc4d43033fcf1::t_d4bae5ee659199 1-314
+entry/src/main/ets/runtime/StateManager.ets
+  s_3dc4d43033fcf1::t_bc089772614488 1-1233
+entry/src/main/ets/runtime/WidgetActionPort.ets
+  s_3dc4d43033fcf1::t_fde9803f3ef32a 1-121
+entry/src/main/ets/runtime/WidgetActionValidation.ets
+  s_3dc4d43033fcf1::t_73ba95b81b7539 1-73
+entry/src/main/ets/runtime/WidgetBackground.ets
+  s_3dc4d43033fcf1::t_b1c8510c260590 1-316
+entry/src/main/ets/runtime/WidgetFrameBuilder.ets
+  s_3dc4d43033fcf1::t_52e28e6275eeb7 1-1137
+entry/src/main/ets/runtime/WidgetFrameDigest.ets
+  s_3dc4d43033fcf1::t_0d81502a893d70 1-14
+entry/src/main/ets/runtime/WidgetSettle.ets
+  s_3dc4d43033fcf1::t_5195368c7bb691 1-183
+entry/src/main/ets/runtime/WidgetSnapshotIo.ets
+  s_3dc4d43033fcf1::t_31b7ce933e7697 1-99,101-260,262-307
+entry/src/main/ets/runtime/WidgetSnapshotStore.ets
+  s_3dc4d43033fcf1::t_2b3adaa888015c 1-327
+entry/src/main/ets/runtime/WidgetStateReader.ets
+  s_3dc4d43033fcf1::t_90955f065763ee 1-11,14-24,27-31,34-37,40-48,50-54,57-58,61-62,65-67,70-74,77-80,82-84,86-92,94-97,99-100,103-114,116-150
+entry/src/main/ets/runtime/shared/Messages.ets
+  s_3dc4d43033fcf1::t_a3c7fd3e71bd85 96-105,117-125,127,129,131-132
+entry/src/main/ets/runtime/shared/StatePort.ets
+  s_3dc4d43033fcf1::t_d7a1fc369ac2c5 1-165
+entry/src/main/ets/runtime/trace/StageTrace.ets
+  s_3dc4d43033fcf1::t_cf4be768106823 1-92,182-189,196,205-246
+entry/src/main/ets/vera/AppNavigation.ets
+  s_3dc4d43033fcf1::t_22cece7b955b7f 23,25-27,31,39,45,47-86
+entry/src/main/ets/vera/DataValue.ets
+  s_3dc4d43033fcf1::t_8c0206b223ba4c 1-36
+entry/src/main/ets/vera/DeepSeekEngine.ets
+  s_3dc4d43033fcf1::t_29b12f4a05fdb0 1,6,15-16,18-25,27-29,37,40-47,49,51,54,56-57,61,63,65-76,88-113,148,154-160,186-189,216-229,295-296,335-339,341-343,345-349,351,354,356-359,361-391,395-397,399-408,446,453-454,461-487,544-546,570-571,645-664,666-668,672,675-690,701-725,727-728,742,745,761-762,825,875-878,929-930,975-978,991-993,1002-1065,1150-1151,1159-1213,1261,1263,1273,1296,1299
+entry/src/main/ets/vera/FormBindingContract.ets
+  s_3dc4d43033fcf1::t_ad7dc181f0381a 1-95
+entry/src/main/ets/vera/FormBindingIo.ets
+  s_3dc4d43033fcf1::t_51141fde17ef19 1-133
+entry/src/main/ets/vera/FormBindingReceiver.ets
+  s_3dc4d43033fcf1::t_1a87be6ab5977b 1-232
+entry/src/main/ets/vera/FormBindingTransport.ets
+  s_3dc4d43033fcf1::t_5866dc303c8f02 1-96
+entry/src/main/ets/vera/FormBindingWriter.ets
+  s_3dc4d43033fcf1::t_05bd08ed522449 1-100
+entry/src/main/ets/vera/FormBindings.ets
+  s_3dc4d43033fcf1::t_5d40f04f787aa2 1,3-10,12-140,142-144,147-148,151-157,159-170,173-176,181,188,192,194-199,206-209,213-231,236-257,264,267-268,270,272-273,275-276,278-283
+entry/src/main/ets/vera/FormCardFrames.ets
+  s_3dc4d43033fcf1::t_442f832da2db48 1-108,110-111,113-144,146-274,276-281,285-288,291-296,299-350,352-387,389-399,402-443,445-551,554-582,585-593,595-623,625-634,637-664,666,669-726
+entry/src/main/ets/vera/FormCardPublication.ets
+  s_3dc4d43033fcf1::t_fc2dc157469aee 1-170
+entry/src/main/ets/vera/FormUpdater.ets
+  s_3dc4d43033fcf1::t_e07af9c116757a 1,4-44,63-182,184-198,200-321,323-367,370-375,377-454,456-508,513-532,534-563,565,568-624
+entry/src/main/ets/vera/JevProxy.ets
+  s_3dc4d43033fcf1::t_b3ec72c5bd13a7 267,485-486
+entry/src/main/ets/vera/LiveFormService.ets
+  s_3dc4d43033fcf1::t_061c578765e864 2-17,19,21-25,27-39,44-49,52-105,108-138,140-189,191-202,206-209,213-214,216-218,220-238,240-243
+entry/src/main/ets/vera/LiveWidgetPublish.ets
+  s_3dc4d43033fcf1::t_875e527b548322 2-3,5-9,14-19,21-27,29,32-33,37,39,44-49,51
+entry/src/main/ets/vera/LlamaEngine.ets
+  s_3dc4d43033fcf1::t_caad18b45d10e6 2-4,9,13-14,84-95,97-100,102-115,117-119,121-122
+entry/src/main/ets/vera/LocalJev.ets
+  s_3dc4d43033fcf1::t_0d7b06563a92a2 15-25,35,53
+entry/src/main/ets/vera/LocalModel.ets
+  s_3dc4d43033fcf1::t_4363e69ecff412 2-4,6-11,13-16,18-21,23-24,27-37,39-44,46-55,57-62,64-72,75-81,85-87,89-92,94-151,155-156,158-217,219-222,224-232,234-249,252-259,261-275,277-286,288-290,294-295,297-307,309-312,315-330,333-345,347-349,354-355,357-368,370-388,390-396,398,402-409,411-412,414-420,422-466,468-485,488-489
+entry/src/main/ets/vera/LocalModelConfig.ets
+  s_3dc4d43033fcf1::t_d357d2cfae9b7b 2-13,16-17,19-23,25-35,38-70,73-88,91-94,96-113,117-120,123-133,136-181,184-208,210-212,214,216-218,220
+entry/src/main/ets/vera/LocalPassthrough.ets
+  s_3dc4d43033fcf1::t_7eba19f7555b3e 1-124
+entry/src/main/ets/vera/LocalPrompt.ets
+  s_3dc4d43033fcf1::t_7dd4db71fa606b 1-174
+entry/src/main/ets/vera/LocalRequest.ets
+  s_3dc4d43033fcf1::t_d8e33f9e15729a 1-14
+entry/src/main/ets/vera/LocalSignatures.ets
+  s_3dc4d43033fcf1::t_906a8087196b4b 1-321
+entry/src/main/ets/vera/ModelUnreachable.ets
+  s_3dc4d43033fcf1::t_b36a71c1d899f9 1-19
+entry/src/main/ets/vera/NeedsChoose.ets
+  s_3dc4d43033fcf1::t_becdf8bad9ecee 308-316,478
+entry/src/main/ets/vera/NeedsPlan.ets
+  s_3dc4d43033fcf1::t_05327a6218b89c 11,368-409,656
+entry/src/main/ets/vera/PreparedData.ets
+  s_3dc4d43033fcf1::t_38afe6446c2785 1-8
+entry/src/main/ets/vera/ProjectOperations.ets
+  s_3dc4d43033fcf1::t_0793ab33bc356d 253-258,267,270-272,275-280,348-349,351,354,358,362
+entry/src/main/ets/vera/ProjectStateMigration.ets
+  s_3dc4d43033fcf1::t_6d5e9d2d38035d 1-580
+entry/src/main/ets/vera/ProjectStore.ets
+  s_3dc4d43033fcf1::t_c8b8057bf0eb0a 2-3,5-27,99-100,104-116,124-126,141-153,157-165,169-219,222-258,261-264,268-345,352-353,356-359,362-363,391-400,403-404,458-462,465,469,472,479,512-528,531-541,543-548,562-589,594-607,609-617,619-631
+entry/src/main/ets/vera/QwenTemplate.ets
+  s_3dc4d43033fcf1::t_e1366f7b9ac197 1-382
+entry/src/main/ets/vera/ScreenPlan.ets
+  s_3dc4d43033fcf1::t_4b8e40e1e6b77d 72-77
+entry/src/main/ets/vera/SdkCallShape.ets
+  s_3dc4d43033fcf1::t_46fb131c145b5c 1-56
+entry/src/main/ets/vera/SectionFill.ets
+  s_3dc4d43033fcf1::t_3598fdcfba161f 1,11-12,84,120-131,133-139,141,146,176,182,210-231,233-246
+entry/src/main/ets/vera/SectionFillApp.ets
+  s_3dc4d43033fcf1::t_304b557f55cf09 2,11-12,14-15,48-49,51,56-64,70-73
+entry/src/main/ets/vera/ServiceHealth.ets
+  s_3dc4d43033fcf1::t_45db415851c6b1 2-3,12-13
+entry/src/main/ets/vera/SettingsStore.ets
+  s_3dc4d43033fcf1::t_d78d6af33f07df 30,43-44,137-142,174,192,201-202,204-205,207-208,210,213,215,219,230-231,339-346,368-371,410-415,417,422,429-434,453-466
+entry/src/main/ets/vera/VeraAppRefine.ets
+  s_3dc4d43033fcf1::t_df826dfc95c320 36-48
+entry/src/main/ets/vera/VeraAsk.ets
+  s_3dc4d43033fcf1::t_936916271722b7 16,64-66,90-107
+entry/src/main/ets/vera/VeraCamera.ets
+  s_3dc4d43033fcf1::t_c0c3ee2857ec50 112-117,138-139,234-235,237-239,253-254,256-258
+entry/src/main/ets/vera/VeraCapabilities.ets
+  s_3dc4d43033fcf1::t_6dd333ddda36a3 1-7,12-18,20-22,24-60,62,64-70,72-84,86-109,111,115-127,129-158,161-189,191-226,228-256,258-261,263-264,267-288
+entry/src/main/ets/vera/VeraCatalogFile.ets
+  s_3dc4d43033fcf1::t_83da8e29d82ab2 20,93-99,119,122-123,125,131-132,136
+entry/src/main/ets/vera/VeraCeliaIntentEmbeddingCache.ets
+  s_3dc4d43033fcf1::t_6855e14b435c6b 2-6,12,46-49,51,53,55-62,64,66,75-76
+entry/src/main/ets/vera/VeraCeliaIntentIndex.ets
+  s_3dc4d43033fcf1::t_38843b59d52db8 14-16,24,56,91-96,101-102,107
+entry/src/main/ets/vera/VeraChat.ets
+  s_3dc4d43033fcf1::t_72cd9606297127 16,19,26-28,32,428,447-450,520-523,595-611,816,820-830,844,858,872,896,909
+entry/src/main/ets/vera/VeraCompiler.ets
+  s_3dc4d43033fcf1::t_7660d1dc64edf5 1354-1379,1385
+entry/src/main/ets/vera/VeraCompose.ets
+  s_3dc4d43033fcf1::t_e0984e743fd34b 872-928,2032-2036,2452,2461-2464,3015,4608,4633,4638
+entry/src/main/ets/vera/VeraComposition.ets
+  s_3dc4d43033fcf1::t_6ac75c5b9d472a 513,528-533
+entry/src/main/ets/vera/VeraDiscovery.ets
+  s_3dc4d43033fcf1::t_97d365d86722ea 10-11,26-29
+entry/src/main/ets/vera/VeraEmbeddings.ets
+  s_3dc4d43033fcf1::t_df3b89c001eec9 9-11,22-25,39-44,50-51,53,55,59-63,74-77,96-97,102,105-106,108-112
+entry/src/main/ets/vera/VeraGfx.ets
+  s_3dc4d43033fcf1::t_95f55a414fbaaf 22,110,143,403
+entry/src/main/ets/vera/VeraHoles.ets
+  s_3dc4d43033fcf1::t_7ed20ee6549737 5,18-19,179-180,184,186,192-196,198-200,202-203,227,235-236,238,240-241,268-271,273,275
+entry/src/main/ets/vera/VeraIntentCatalog.ets
+  s_3dc4d43033fcf1::t_7c04edf5293ff7 2-12,14-20,22-23,25,29,33-34,37,40-41,45,47,52,58,61,64-67,71-73,77-79,83-85,88,91-92,95,122-124,135,138,140,152,155,157,159,190,193,195,197,226,228,230,232,234,246,251,253,262,265,291,293,295,320,322,324,348
+entry/src/main/ets/vera/VeraIntentEmbeddingCache.ets
+  s_3dc4d43033fcf1::t_94baf59626b49f 2,4-10,12,18,20,24,28,65-103,105-106,108-118,120-121,123-133,137-145,147-148,152-166,168-182,184-191,195-197,200-207,212-214,216,219,223-224,226,229,231-234,236,238-240,242-258
+entry/src/main/ets/vera/VeraIntentIndex.ets
+  s_3dc4d43033fcf1::t_42ed2f6f235b11 2-7,9-13,17-18,63-68,73-76,93-109,118-125,127-131,135,137,139-141,143-144,151-153,157-167,193,197-199,202-205,207,224-225,235-243,247-250,253-257,259-271,273-274,276-313,317,319-320,324-327,330,345,352-353,355-360,362-374,377-382
+entry/src/main/ets/vera/VeraIntentRegistry.ets
+  s_3dc4d43033fcf1::t_29b50b604dfb4e 8,21-23,27,51-52,57-63,104-111,118-120,128,130,133-134,136-137,139-151,197,219,223-224,228-233,239,255
+entry/src/main/ets/vera/VeraIntents.ets
+  s_3dc4d43033fcf1::t_f89af16468ed39 19,43-59,75-76,98-103
+entry/src/main/ets/vera/VeraInterpreter.ets
+  s_3dc4d43033fcf1::t_64c7555b667c42 12-28,33-40,47,52-63,66,92-173,176-182,186-189,262-266,274-301,303-304,307-332,338-580,584-592,605-610,616,620-691,693-694,698-702,709,714-717,735,741,789,797-802,812-818,838,858-864,874,888-894,921-936,1085,1093,1106,1155-1156
+entry/src/main/ets/vera/VeraLayouts.ets
+  s_3dc4d43033fcf1::t_aa9f3a9aae98e6 2-5,8,27,30,49
+entry/src/main/ets/vera/VeraLive.ets
+  s_3dc4d43033fcf1::t_f70238bbd3548a 25,149-151,175-192
+entry/src/main/ets/vera/VeraLiveWidget.ets
+  s_3dc4d43033fcf1::t_1e8b054a97182e 3-4,6-12,14-16,37,39,42-46,51-53,57-73,78,84-93,96-101,111-118,136,154,169,195,219,251-255
+entry/src/main/ets/vera/VeraRepair.ets
+  s_3dc4d43033fcf1::t_48a8d15dd5c6fc 11
+entry/src/main/ets/vera/VeraRunLog.ets
+  s_3dc4d43033fcf1::t_01dcdd08765b54 33
+entry/src/main/ets/vera/VeraScene.ets
+  s_3dc4d43033fcf1::t_4034445bfe6a39 22,401,1118-1120
+entry/src/main/ets/vera/VeraSdkBackend.ets
+  s_3dc4d43033fcf1::t_d23071bc319bba 240-242
+entry/src/main/ets/vera/VeraSdkEmbeddingCache.ets
+  s_3dc4d43033fcf1::t_6dfb74f6558804 2-5,7-9,15,36,43,53-54,56-59,61,63,65-71,73,75,78-85,90-91,93,96,100-101,103-108,110-121,123-124,126-128
+entry/src/main/ets/vera/VeraSdkEval.ets
+  s_3dc4d43033fcf1::t_f209ea82015fc7 3-4,16,55
+entry/src/main/ets/vera/VeraSdkIndex.ets
+  s_3dc4d43033fcf1::t_df937177958a96 10-14,41,76,89-94,99-101
+entry/src/main/ets/vera/VeraSdkProbe.ets
+  s_3dc4d43033fcf1::t_501bf3edd9c67e 5,26,42
+entry/src/main/ets/vera/VeraSearchBenchmark.ets
+  s_3dc4d43033fcf1::t_ade19152a41485 3,14,29-32,40-53,97-98,121-122,130-131,135,142-1192
+entry/src/main/ets/vera/VeraSectionCompose.ets
+  s_3dc4d43033fcf1::t_9e4d8622b9a3d9 2-4,27,157,201
+entry/src/main/ets/vera/VeraSmoke.ets
+  s_3dc4d43033fcf1::t_e4d19549ab4fc8 160-164
+entry/src/main/ets/vera/VeraStateCarry.ets
+  s_3dc4d43033fcf1::t_e488952cc61696 17,26
+entry/src/main/ets/vera/VeraTemplateContent.ets
+  s_3dc4d43033fcf1::t_d3bfdae8ad4c07 7-8,384,415-416
+entry/src/main/ets/vera/VeraTemplateSelectFlag.ets
+  s_3dc4d43033fcf1::t_9c695ae9f69e3f 10-11
+entry/src/main/ets/vera/VeraTemplates.ets
+  s_3dc4d43033fcf1::t_649200d2d0cb18 4332
+entry/src/main/ets/vera/VeraTiming.ets
+  s_3dc4d43033fcf1::t_1742455e8a1b23 48,109
+entry/src/main/ets/vera/VeraUi.ets
+  s_3dc4d43033fcf1::t_bd92100f88be85 9-10,13,231,241,416,425,481-509,521-584,587-606,1134-1135,1148,1154-1162,1165
+entry/src/main/ets/vera/VeraUiCatalog.ets
+  s_3dc4d43033fcf1::t_06b5e25746306a 276,579
+entry/src/main/ets/vera/VeraUiSelect.ets
+  s_3dc4d43033fcf1::t_66f8696ca0c887 2-6,21-24
+entry/src/main/ets/vera/VeraWebSearch.ets
+  s_3dc4d43033fcf1::t_e959a69672f743 4
+entry/src/main/ets/vera/VeraWidgetRefine.ets
+  s_3dc4d43033fcf1::t_a33d23c746d85b 8-11,41-59,64-69,81-84,87-88,122-126,130,137,158-161,182-183,238,243-247,255-287,293,300-301,569,633-635,678,687-688,720-721,746-756,764-766
+entry/src/main/ets/vera/WidgetActionCall.ets
+  s_3dc4d43033fcf1::t_c39d04665df439 1-207
+entry/src/main/ets/vera/WidgetClock.ets
+  s_3dc4d43033fcf1::t_057c698edcb734 1-33
+entry/src/main/ets/vera/WidgetStatus.ets
+  s_3dc4d43033fcf1::t_80abb0ea97db3e 2,16-17,41-46
+entry/src/main/ets/vera/agent/AgentAlign.ets
+  s_3dc4d43033fcf1::t_1bd7d6a73b7d9c 30
+entry/src/main/ets/vera/agent/AgentAppContract.ets
+  s_3dc4d43033fcf1::t_f4b02bb874d59c 4,6,10,13,27,30-31
+entry/src/main/ets/vera/agent/AgentAppHost.ets
+  s_3dc4d43033fcf1::t_17595e6293b2d1 1-3,6-8,13,17,19-20,45,50-53,55-56,60-61,63,65-73,76-82,84-85,87-103,126-129
+entry/src/main/ets/vera/agent/AgentCustom.ets
+  s_3dc4d43033fcf1::t_9226258fe74ed6 13-15,17,24,26,28-31,114-118,333-358,362-364,366-368,403-416,429-431,442-444,455,534,536,538-539
+entry/src/main/ets/vera/agent/AgentHole.ets
+  s_3dc4d43033fcf1::t_ce3fd249c125a6 8-9,111-123,126-137,141,156-157,167-168,182-183,186,189-190,205-207,211-212,220,224-257,273-274
+entry/src/main/ets/vera/agent/AgentHost.ets
+  s_3dc4d43033fcf1::t_577b577c2a17ec 10-11,13,63-67,76-77,79-84,110-233
+entry/src/main/ets/vera/agent/AgentRepair.ets
+  s_3dc4d43033fcf1::t_d55f74de71cf95 7,10,72,76-80,102,111-122,124,138
+entry/src/main/ets/vera/agent/AgentSectionEdit.ets
+  s_3dc4d43033fcf1::t_a5629403d58387 75-95,97-106,111,124,130,132-133
+entry/src/main/ets/vera/agent/AgentSurface.ets
+  s_3dc4d43033fcf1::t_19bfa63badd7e0 16,18,25-26,239,265,274-284,295-298
+entry/src/main/ets/vera/agent/AgentSurfaceEdit.ets
+  s_3dc4d43033fcf1::t_0f04929324209d 14-16,40,103,108-126,135-138,140,156,170-227
+entry/src/main/ets/vera/agent/AgentWidget.ets
+  s_3dc4d43033fcf1::t_1384c77f92456e 10,13-14,77,81-83,89-108,130-131
+entry/src/main/ets/vera/agent/AppFormat.ets
+  s_3dc4d43033fcf1::t_a0b57d0dbe644c 1-38
+entry/src/main/ets/vera/agent/PreparedOperation.ets
+  s_3dc4d43033fcf1::t_5d0dfcf8ffb0f2 1-123
+entry/src/main/ets/vera/agent/SectionFormat.ets
+  s_3dc4d43033fcf1::t_c6b7d6c8934f14 1-18
+entry/src/main/ets/vera/agent/VeraAgent.ets
+  s_3dc4d43033fcf1::t_daa9048daed685 15-17,19,22,27,45-59,97-131,186-233,235-255,257-282,284-292,294-302,305,327,329-391,393-407,409-415,429-430,432-439,442,444-486,489-548,550-571,574-617
+entry/src/main/ets/vera/agent/VeraBuildRoute.ets
+  s_3dc4d43033fcf1::t_720e081cf70383 17-20,27,56-63,65,79-85,88-90,94-95,97,99-100,106-110,112-113,115-119,122-123,126-129,131,133-150,161,176-279,284-290,292,298,304,311-321
+entry/src/main/ets/vera/benchmarks/BenchmarkEnvironment.ets
+  s_3dc4d43033fcf1::t_789e1dd65c1b29 1-32
+entry/src/main/ets/vera/benchmarks/BenchmarkProtocol.ets
+  s_3dc4d43033fcf1::t_7960119db277af 1-7
+entry/src/main/ets/vera/benchmarks/BenchmarkRunner.ets
+  s_3dc4d43033fcf1::t_e5376448b29567 1-137
+entry/src/main/ets/vera/benchmarks/BenchmarkWriters.ets
+  s_3dc4d43033fcf1::t_8418e8b8fc7054 1-16
+entry/src/main/ets/vera/benchmarks/DeviceBenchmarkAdapter.ets
+  s_3dc4d43033fcf1::t_aaceab08a6264a 1-133
+entry/src/main/ets/vera/benchmarks/PlanningCheckpoint.ets
+  s_3dc4d43033fcf1::t_9ab30cdbbf0a4b 1-206
+entry/src/main/ets/vera/codewriter/CodeRequestHandlers.ets
+  s_3dc4d43033fcf1::t_a9c42423f6b495 1-30
+entry/src/main/ets/vera/codewriter/EmptyCodeResponse.ets
+  s_3dc4d43033fcf1::t_7a81e1cbb59f85 1-32
+entry/src/main/ets/vera/codewriter/README.md
+  s_3dc4d43033fcf1::t_f32bfc22633541 1-147
+entry/src/main/ets/vera/codewriter/inference/InferenceServer.ets
+  s_3dc4d43033fcf1::t_0f26e36dfe8cef 1-94
+entry/src/main/ets/vera/codewriter/inference/implementations/ChatCompletionsProtocol.ets
+  s_3dc4d43033fcf1::t_5c118ac8da91f8 1-16
+entry/src/main/ets/vera/codewriter/inference/implementations/HttpInferenceServer.ets
+  s_3dc4d43033fcf1::t_dbb26e585d02ae 1-30
+entry/src/main/ets/vera/codewriter/inference/implementations/LlamaChatInferenceServer.ets
+  s_3dc4d43033fcf1::t_3d4942476139b3 1-5,7-54,56
+entry/src/main/ets/vera/codewriter/pipelines/CatalogueLanguage.ets
+  s_3dc4d43033fcf1::t_ddc119ff3b5ee5 1-14
+entry/src/main/ets/vera/codewriter/pipelines/SourceText.ets
+  s_3dc4d43033fcf1::t_e82d375d40c009 1-12
+entry/src/main/ets/vera/codewriter/pipelines/conversation/turn/Default.ets
+  s_3dc4d43033fcf1::t_c5e9ce526537d6 1-39
+entry/src/main/ets/vera/codewriter/pipelines/conversation/turn/Trained.ets
+  s_3dc4d43033fcf1::t_0ff75f9c0a738a 1-57
+entry/src/main/ets/vera/codewriter/pipelines/function/FunctionBodyFormat.ets
+  s_3dc4d43033fcf1::t_9e22f4e7f1f8db 1-50
+entry/src/main/ets/vera/codewriter/pipelines/function/bodies/Default.ets
+  s_3dc4d43033fcf1::t_87ec1a414e6abc 1-47
+entry/src/main/ets/vera/codewriter/pipelines/function/bodies/Trained.ets
+  s_3dc4d43033fcf1::t_5f402974ad572c 1-58
+entry/src/main/ets/vera/codewriter/pipelines/function/repair/Default.ets
+  s_3dc4d43033fcf1::t_4e9081596f5e54 1-47
+entry/src/main/ets/vera/codewriter/pipelines/function/repair/Trained.ets
+  s_3dc4d43033fcf1::t_381548ed40ef54 1-58
+entry/src/main/ets/vera/codewriter/pipelines/program/ProgramLanguage.ets
+  s_3dc4d43033fcf1::t_8b61a3f3516333 1-36
+entry/src/main/ets/vera/codewriter/pipelines/program/edit/Default.ets
+  s_3dc4d43033fcf1::t_b06284df27c93b 1-54
+entry/src/main/ets/vera/codewriter/pipelines/program/edit/Replacement.ets
+  s_3dc4d43033fcf1::t_55337a8439c949 1-33
+entry/src/main/ets/vera/codewriter/pipelines/program/edit/Trained.ets
+  s_3dc4d43033fcf1::t_924bd4af0776df 1-95
+entry/src/main/ets/vera/codewriter/pipelines/program/initial/Default.ets
+  s_3dc4d43033fcf1::t_98dd96e38a0842 1-31
+entry/src/main/ets/vera/codewriter/pipelines/program/initial/Trained.ets
+  s_3dc4d43033fcf1::t_e2bb73d4772729 1-43
+entry/src/main/ets/vera/codewriter/pipelines/program/repair/Default.ets
+  s_3dc4d43033fcf1::t_a47a63d1381a3c 1-42
+entry/src/main/ets/vera/codewriter/pipelines/program/repair/Replacement.ets
+  s_3dc4d43033fcf1::t_26cb0250ae5160 1-35
+entry/src/main/ets/vera/codewriter/pipelines/program/repair/Trained.ets
+  s_3dc4d43033fcf1::t_65f1e3e5afbb76 1-78
+entry/src/main/ets/vera/codewriter/pipelines/program/rewrite/Default.ets
+  s_3dc4d43033fcf1::t_4aab5202048c91 1-35
+entry/src/main/ets/vera/codewriter/pipelines/program/rewrite/Trained.ets
+  s_3dc4d43033fcf1::t_a94d848c1db520 1-47
+entry/src/main/ets/vera/codewriter/pipelines/program/surface/Default.ets
+  s_3dc4d43033fcf1::t_bbb6e92dbad967 1-36
+entry/src/main/ets/vera/codewriter/pipelines/program/surface/Trained.ets
+  s_3dc4d43033fcf1::t_4c95437a6778fe 1-48
+entry/src/main/ets/vera/codewriter/pipelines/section/CompactSectionRules.ets
+  s_3dc4d43033fcf1::t_c1cc20c05a1db5 1-50
+entry/src/main/ets/vera/codewriter/pipelines/section/SectionRules.ets
+  s_3dc4d43033fcf1::t_97b5dd1a72eab2 1-104
+entry/src/main/ets/vera/codewriter/pipelines/section/edit/Compact.ets
+  s_3dc4d43033fcf1::t_a7e207668b6f54 1-73
+entry/src/main/ets/vera/codewriter/pipelines/section/edit/Default.ets
+  s_3dc4d43033fcf1::t_d604c89c8c66ab 1-73
+entry/src/main/ets/vera/codewriter/pipelines/section/edit/Trained.ets
+  s_3dc4d43033fcf1::t_29ab5bfffb60b5 1-86
+entry/src/main/ets/vera/codewriter/pipelines/section/initial/Compact.ets
+  s_3dc4d43033fcf1::t_78dc1eb784876a 1-62
+entry/src/main/ets/vera/codewriter/pipelines/section/initial/Default.ets
+  s_3dc4d43033fcf1::t_0a8eb6f3699240 1-59
+entry/src/main/ets/vera/codewriter/pipelines/section/initial/Trained.ets
+  s_3dc4d43033fcf1::t_505938abb26a47 1-74
+entry/src/main/ets/vera/codewriter/pipelines/section/rewrite/Compact.ets
+  s_3dc4d43033fcf1::t_4de58bcfb40c3f 1-61
+entry/src/main/ets/vera/codewriter/pipelines/section/rewrite/Default.ets
+  s_3dc4d43033fcf1::t_1e762ce7c5557b 1-60
+entry/src/main/ets/vera/codewriter/pipelines/section/rewrite/Trained.ets
+  s_3dc4d43033fcf1::t_4ce5900ed27ad8 1-74
+pack-widget-abc.sh
+  s_3dc4d43033fcf1::t_a469eb08a284b0 1-49
+sign-system.sh
+  s_3dc4d43033fcf1::t_f39f973c191b54 42-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "bdbf26fc1d9b419095142efc8ec1df9fafea5b37",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "glm-5.3"
+      },
+      "human_author": "Yuqiang Xian <xianyuqiang@huawei.com>",
+      "total_additions": 350,
+      "total_deletions": 1,
+      "overridden_lines": 0,
+      "turn_models": {
+        "t_3059d86c89739e": "glm-5.3",
+        "t_73b52f484c1b42": "glm-5.3"
+      },
+      "model_totals": {
+        "glm-5.3": {
+          "additions": 350,
+          "deletions": 1
+        }
+      }
+    }
+  }
+}
