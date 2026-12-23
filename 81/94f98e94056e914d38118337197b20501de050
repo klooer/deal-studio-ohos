@@ -1,0 +1,54 @@
+docs/local-jev/host-eval.md
+  s_3dc4d43033fcf1::t_32bab66fd7825a 1827-1832
+  s_3dc4d43033fcf1::t_ea0b16c5ada4c8 1824-1826
+  s_3dc4d43033fcf1::t_e28a56a521416c 1833-1835
+  s_3dc4d43033fcf1::t_e782f7825f1038 1746-1823,1836-1957
+entry/src/main/ets/vera/VeraLocalNapi.ets
+  s_3dc4d43033fcf1::t_4f560f4cb8193d 32,39
+  s_3dc4d43033fcf1::t_722e2d890d802e 33-38
+native/local-jev/src/laya.rs
+  s_3dc4d43033fcf1::t_2e7eadedc9b24f 668,790
+  s_3dc4d43033fcf1::t_c9594639a559a4 912-939
+docs/local-jev/README.md
+  s_3dc4d43033fcf1::t_59a9c56858663e 322,325-329,671,679-707
+tools/local-jev/eval/data-consistency-sweep.py
+  s_3dc4d43033fcf1::t_16b43361c2c7b5 26-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.1",
+  "base_commit_sha": "8194f98e94056e914d38118337197b20501de050",
+  "prompts": {},
+  "humans": {
+    "h_a03eed9a33d93b": {
+      "author": "Yuqiang Xian <xianyuqiang@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_3dc4d43033fcf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27d66f03-bad8-410c-b34e-7c3feb097f81",
+        "model": "glm-5.3"
+      },
+      "human_author": null,
+      "total_additions": 78,
+      "total_deletions": 9,
+      "overridden_lines": 0,
+      "turn_models": {
+        "t_2e7eadedc9b24f": "glm-5.3",
+        "t_32bab66fd7825a": "glm-5.3",
+        "t_4f560f4cb8193d": "glm-5.3",
+        "t_722e2d890d802e": "glm-5.3",
+        "t_bd9171606383da": "glm-5.3",
+        "t_c9594639a559a4": "glm-5.3"
+      },
+      "model_totals": {
+        "glm-5.3": {
+          "additions": 84,
+          "deletions": 11
+        }
+      }
+    }
+  }
+}
